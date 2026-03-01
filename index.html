@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Logo Animada Livestream</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: transparent; /* Permite fundo transparente se usado como Fonte de Navegador no OBS */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            overflow: hidden;
+        }
+        .logo-container {
+            /* Animação de flutuação contínua de 4 segundos */
+            animation: float 4s ease-in-out infinite;
+            animation: name duration timing-function delay iteration-count direction fill-mode;
+            /* Efeito de brilho em volta da imagem */
+           
+        }
+        .logo-container img {
+
+            background-color: transparent;
+            max-width: 500px; /* Tamanho ajustável */
+            height: auto;
+            border-radius: 15px; /* Suaviza as bordas da imagem branca */
+        }
+
+        @keyframes float {
+            0% {
+                transform: translateY(0px);
+            }
+            50% {
+                transform: translateY(-40px); /* Sobe 40 pixels */
+            }
+            100% {
+                transform: translateY(0px);
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="logo-container">
+        <!-- A imagem foi embutida diretamente no código para facilitar o uso -->
+         <img src="1-5ab6eb90.png" alt="Logo Animado">;
+        </div>
+</body>
+</html>
